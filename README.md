@@ -1,0 +1,2 @@
+# KnowledgeDistillation-MobileNetV2
+基于知识蒸馏的轻量化图像分类模型
